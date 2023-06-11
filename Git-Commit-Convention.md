@@ -18,17 +18,17 @@
 
 # commit 예시
 ```bash
-FIX: 모델 validation 오류 수정
+[FIX]: 모델 validation 오류 수정
 - Book title 제목 default 값 추가
 - User intra 최소 길이 0으로 변경
 ```
 
 ```bash
-FEAT: 로그인 기능 추가
+[FEAT]: 로그인 기능 추가
 - auth/ api 추가
 ```
 
 ```bash
-TEST: bookController 테스트 코드 추가 
+[TEST]: bookController 테스트 코드 추가 
 - 책 제목에 대한 유효성 테스트 추가
 ```
